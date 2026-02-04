@@ -1,0 +1,160 @@
+body {
+    background-color: #884c3e; 
+    font-family: 'Jaini Purva', serif;
+    margin: 0;
+    color: #000000;
+}
+
+img {
+    max-width: 100%;
+}
+
+header {
+    max-width: 1100px;
+    margin: 48px auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 16px;
+}
+
+header p {
+    margin: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+header a {
+    text-decoration: none;
+    color: #fff; 
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+header nav a {
+    color: #fff ;
+}
+
+main {
+    flex-grow: 1;
+}
+
+section.info {
+    background-color: #681c0c;
+    padding: 64px 16px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+section.info h1 {
+    margin: 0;
+    color: #fff;
+    font-weight: normal;
+    text-align: center;
+    font-size: 68px;
+}
+
+section.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    max-width: 1100px;
+    margin: 48px auto;
+    gap: 16px;
+    padding: 0 16px;
+}
+
+section.card h2, section.card p {
+    margin: 0;
+    padding: 0;
+}
+
+section.card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+section.card h2 {
+    font-size: 22px; 
+    font-weight: bold;
+    padding: 16px 16px 8px 16px;
+    color: #e27d60
+}
+
+section.card div:hover {
+    transform: translateY(-5px);
+}
+
+section.card p {
+    font-size: 16px;
+    color: #d1cbc9; 
+    padding: 0 16px 16px 16px;
+    line-height: 1.6;
+}
+
+section.card div {
+    background-color: #1a0a06; 
+    border-radius: 12px;       
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5); 
+    border: 1px solid rgba(255,255,255,0.05); 
+    transition: transform 0.3s ease; 
+}
+
+footer {
+    margin: 64px auto 0 auto;
+    max-width: 1100px;
+    border-top: none; 
+    position: relative;
+    text-align: center;
+    padding: 24px;
+    }
+
+    footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #e27d60, transparent);
+    box-shadow: 0px 0px 10px rgba(255, 202, 40, 0.5); /* Bagliore */
+}
+
+footer p {
+    font-size: 14px;
+    color: #ccc;
+    margin: 0;
+}
+
+@media (max-width:600px) {
+    section.info h1 {
+        font-size: 48px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    section.card div.item {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    section.card img {
+        height: 200px;
+        width: 100%;
+        border-radius: 8px 8px 0 0;
+    }
+}
